@@ -39,3 +39,11 @@ I am available for freelance projects in data analysis, Excel dashboards, SQL re
 - ▶️ YouTube: [@Iamkaifattar](https://www.youtube.com/@Iamkaifattar)
 - 🐙 GitHub: [@iamkaifattar](https://github.com/iamkaifattar)
 - 📧 Email: [kaifattar237@gmail.com](mailto:kaifattar237@gmail.com)
+
+
+### Freelancing profiles
+
+- 🟢 Fiverr: [fiverr.com/kaifattar1](https://www.fiverr.com/kaifattar1)
+- 🔵 Freelancer: [freelancer.com/u/Kaifuattar](https://www.freelancer.com/u/Kaifuattar)
+- 🟠 Guru: [guru.com/freelancers/kaif-akhtar-attar](https://www.guru.com/freelancers/kaif-akhtar-attar)
+- 🟣 Truelancer: [truelancer.com/freelancer/kaifattar](https://www.truelancer.com/freelancer/kaifattar)
