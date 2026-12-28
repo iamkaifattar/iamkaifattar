@@ -34,12 +34,11 @@ I am a Data Analyst focused on turning raw data into clear, decision-ready repor
 
 I am available for freelance projects in data analysis, Excel dashboards, SQL reporting and Power BI. Connect with me here:
 
-- 💼 LinkedIn: [linkedin.com/in/kaif-attar](https://www.linkedin.com/in/kaif-attar)
+- 💼 LinkedIn: [linkedin.com/in/kaif-attar-20763a23a](https://www.linkedin.com/in/kaif-attar-20763a23a/)
 - 📸 Instagram: [@iamkaifattar](https://www.instagram.com/iamkaifattar)
 - ▶️ YouTube: [@Iamkaifattar](https://www.youtube.com/@Iamkaifattar)
 - 🐙 GitHub: [@iamkaifattar](https://github.com/iamkaifattar)
 - 📧 Email: [kaifattar237@gmail.com](mailto:kaifattar237@gmail.com)
-
 
 ### Freelancing profiles
 
